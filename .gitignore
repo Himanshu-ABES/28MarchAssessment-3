@@ -31,3 +31,16 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Security / Secrets ###
+src/main/resources/application.properties
+src/test/resources/application.properties
+*.env
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+secrets/
